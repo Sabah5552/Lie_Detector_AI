@@ -22,7 +22,7 @@
 | Aaditya Vivek Prasade | Backend developer: FastAPI, speech and NLP modules |
 | **Sabah Azrin Karim (me)** | **UI/UX design** (brand, colour system, all screens) and **QA and usability testing** |
 
-The team's multimodal model code is published by Klika at [github.com/Klika-Wong/LIE_Detection](https://github.com/Klika-Wong/LIE_Detection). The courtroom dataset it was trained on cannot be shared.
+The team's multimodal model code is published by Klika at [github.com/Klika-Wong/LIE_Detection](https://github.com/Klika-Wong/LIE_Detection). The thesis models were trained on the University of Michigan courtroom recordings and tested on videos our team recorded ourselves. Neither can be shared: the first for licensing reasons, the second to protect the privacy of the people filmed.
 
 ## My Work
 
@@ -51,7 +51,7 @@ With Hao Xinkai, I designed the front-end test cases (file upload, analysis prog
 
 ### 3. A working rebuild (this repository)
 
-Because the thesis models and data are not public, the original interface cannot run. So I rebuilt it as a web app and trained **my own text-deception model** on a public dataset to power it:
+**This is not the original thesis system.** Its models and data cannot be shared (see above), so the original interface cannot run. So I rebuilt it as a web app and trained **my own text-deception model** on a public dataset to power it:
 
 - **Text analysis (live):** paste a statement and the needle moves; the verdict is *likely truthful*, *uncertain* or *likely deceptive*.
 - **Explainable by design:** every word is highlighted by how much it pushed the decision towards truth or lie, with the strongest signals listed.
